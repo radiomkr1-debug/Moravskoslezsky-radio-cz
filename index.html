@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Moravskoslezské rádio</title>
+
+  <style>
+    body {
+      background: #0d1b2a;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 40px;
+    }
+
+    .player {
+      margin-top: 40px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: darkred;
+    }
+  </style>
+
+</head>
+<body>
+
+<h1>🎧 Moravskoslezské rádio</h1>
+
+<div class="player">
+  <audio id="radio" src="http://icecast8.play.cz/kisspublikum128.mp3"></audio>
+  <br><br>
+  <button onclick="playRadio()">▶ Přehrát</button>
+</div>
+
+<script>
+function playRadio() {
+  document.getElementById("radio").play();
+}
+</script>
+
+</body>
+</html>
